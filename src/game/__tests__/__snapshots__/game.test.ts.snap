@@ -1,0 +1,9 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`random never changes its sequence 1`] = `
+[
+  0.7442723463755101,
+  0.6995149285066873,
+  0.5680174662265927,
+]
+`;
